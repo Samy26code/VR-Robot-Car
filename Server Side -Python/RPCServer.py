@@ -15,7 +15,7 @@ import HiwonderSDK.Board as Board
 import HiwonderSDK.mecanum as mecanum
 import Functions.Running as Running
 import Functions.lab_adjust as lab_adjust
-import Functions.ColorDetect as ColorDetect_
+from Functions import ColorDetect as ColorDetect_
 import Functions.ColorTracking as ColorTracking_
 import Functions.VisualPatrol as VisualPatrol_
 import Functions.QuickMark as QuickMark_
